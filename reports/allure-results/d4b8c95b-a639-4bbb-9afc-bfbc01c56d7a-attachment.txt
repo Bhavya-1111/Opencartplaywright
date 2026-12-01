@@ -1,0 +1,22 @@
+[2026-11-30T14:59:41.245Z] [Info] ***Test Execution Started***
+[2026-11-30T14:59:41.248Z] [Info] ***navigating to the OpenCart page***
+[2026-11-30T14:59:42.426Z] [debug] ***Opencart Application Opened***
+[2026-11-30T14:59:42.427Z] [error] ***Opencart page dint open ***
+[2026-11-30T14:59:42.428Z] [Info] ***Creating object for Homepage***
+[2026-11-30T14:59:42.429Z] [Info] ***Object Created***
+[2026-11-30T14:59:42.430Z] [Info] ***Clicking Myaccount link***
+[2026-11-30T14:59:43.266Z] [debug] ***Myaccount Clicked***
+[2026-11-30T14:59:43.269Z] [error] ***Error occured while clicking Myaccount***
+[2026-11-30T14:59:43.272Z] [Info] ***Clicking Login link***
+[2026-11-30T14:59:43.742Z] [debug] ***Loginpage Opened***
+[2026-11-30T14:59:43.744Z] [error] ***Error occured Loginpage didnt open***
+[2026-11-30T14:59:43.745Z] [Info] ***Creating object for Login page***
+[2026-11-30T14:59:43.746Z] [debug] ***Object Created ***
+[2026-11-30T14:59:43.747Z] [Info] ***entering Username***
+[2026-11-30T14:59:43.972Z] [debug] ***Username Entered***
+[2026-11-30T14:59:43.974Z] [Info] ***entering password***
+[2026-11-30T14:59:44.078Z] [debug] ***password Entered***
+[2026-11-30T14:59:44.080Z] [Info] ***Clicking  Login button***
+[2026-11-30T14:59:46.561Z] [debug] ***Login Button Clicked***
+[2026-11-30T14:59:46.687Z] [Trace] ***Login Successfull***
+[2026-11-30T14:59:46.687Z] [error] ***Login Failed***

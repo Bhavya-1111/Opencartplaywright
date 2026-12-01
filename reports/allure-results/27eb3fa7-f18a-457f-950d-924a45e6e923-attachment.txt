@@ -1,0 +1,18 @@
+[2026-12-01T12:30:00.978Z] [Info] ***Test Execution Started***
+[2026-12-01T12:30:00.980Z] [Info] ***navigating to the OpenCart page***
+[2026-12-01T12:30:02.955Z] [debug] ***Opencart Application Opened***
+[2026-12-01T12:30:02.956Z] [Info] ***Creating object for Homepage***
+[2026-12-01T12:30:02.957Z] [Info] ***Object Created***
+[2026-12-01T12:30:02.958Z] [Info] ***Clicking Myaccount link***
+[2026-12-01T12:30:03.913Z] [debug] ***Myaccount Clicked***
+[2026-12-01T12:30:03.914Z] [Info] ***Clicking Login link***
+[2026-12-01T12:30:05.121Z] [debug] ***Loginpage Opened***
+[2026-12-01T12:30:05.122Z] [Info] ***Creating object for Login page***
+[2026-12-01T12:30:05.124Z] [debug] ***Object Created ***
+[2026-12-01T12:30:05.125Z] [Info] ***entering Username***
+[2026-12-01T12:30:05.312Z] [debug] ***Username Entered***
+[2026-12-01T12:30:05.314Z] [Info] ***entering password***
+[2026-12-01T12:30:05.403Z] [debug] ***password Entered***
+[2026-12-01T12:30:05.404Z] [Info] ***Clicking  Login button***
+[2026-12-01T12:30:07.517Z] [debug] ***Login Button Clicked***
+[2026-12-01T12:30:07.612Z] [Trace] ***Login Successfull***
