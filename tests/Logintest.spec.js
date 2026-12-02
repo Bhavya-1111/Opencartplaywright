@@ -70,7 +70,7 @@ test('Login Opencart',async ({page})=>{
   }
   catch(err){
 
-      logger.error('***Login Failed***');
+     logger.error('***Login Failed***');
     error(err.message);
 
   }

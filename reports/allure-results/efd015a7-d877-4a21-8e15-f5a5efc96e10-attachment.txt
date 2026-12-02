@@ -1,0 +1,10 @@
+[2026-12-01T14:22:44.705Z] [Info] ***Test Execution Started***
+[2026-12-01T14:22:44.707Z] [Info] ***navigating to the OpenCart page***
+[2026-12-01T14:22:45.927Z] [Info] ***Creating object for Homepage***
+[2026-12-01T14:22:45.928Z] [Info] ***Object Created***
+[2026-12-01T14:22:45.929Z] [Info] ***Clicking Myaccount link***
+[2026-12-01T14:22:47.529Z] [Info] ***Clicking Login link***
+[2026-12-01T14:22:48.055Z] [Info] ***Creating object for Login page***
+[2026-12-01T14:22:48.069Z] [Info] ***entering Username***
+[2026-12-01T14:22:48.537Z] [Info] ***entering password***
+[2026-12-01T14:22:48.718Z] [Info] ***Clicking  Login button***
